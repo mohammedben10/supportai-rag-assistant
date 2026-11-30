@@ -200,3 +200,17 @@ SupportAI is an educational prototype. Generated responses should be grounded in
 *From documents to evidence-backed answers.*
 
 </div>
+
+---
+
+## My Contributions
+
+> Scope below is derived from commits authored by **mohammedben10** in this repository.
+
+**NLP intent classification & model serving**
+
+- Built the intent classifier over the 14 official support intents, comparing TF-IDF + Logistic Regression, Linear SVM and embedding-based models (`ml/nlp/intent_clf/train.py`, `nlp_core.py`, `inference.py`).
+- Curated and annotated the pilot evaluation set aligned with the official intent taxonomy (`data/annotations/pilot_20_annotation_sheet.csv`).
+- Ran the model-comparison study with SBERT and published metrics, a confusion matrix and error analysis (`ml/nlp/notebooks/model_comparison.ipynb`, `ml/nlp/reports/`).
+- Packaged the selected model behind FastAPI (`ml/nlp/api/main.py`) with a dedicated Dockerfile, a Compose service, a slim serving dependency set (`requirements-serve.txt`) and a backend contract test (`ml/nlp/tests/test_backend_contract.py`).
+- Documented the serving decision and trade-offs in `ml/nlp/README.md`.
